@@ -23,7 +23,7 @@ namespace PersonalGlossaryWeb.Controllers
             List<TermDTO> termList = new();
             try
             {
-                var response = await _termService.GetAllAsync<ApiResponse<List<TermDTO>>>("");
+                var response = await _termService.GetAllAsync<ApiResponse<List<TermDTO>>>();
                 if (response != null && response.Success && response.Data != null)
                 {
                     termList = response.Data;

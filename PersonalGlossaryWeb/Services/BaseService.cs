@@ -21,7 +21,7 @@ namespace PersonalGlossaryWeb.Services
             this.ResponseModel = new();
             _httpClient = httpClient;
         }
-
+        
         public async Task<T?> SendAsync<T>(ApiRequest apiRequest)
         {
             try

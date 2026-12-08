@@ -38,7 +38,7 @@ namespace PersonalGlossary_API.Controllers
         }
 
         [HttpGet("{id:int}")]
-        [Authorize(Roles = "Member")]
+        //[Authorize(Roles = "Member")]
         [ProducesResponseType(typeof(ApiResponse<TermDTO>), StatusCodes.Status404NotFound)]
         [ProducesResponseType(typeof(ApiResponse<TermDTO>), StatusCodes.Status200OK)]
         [ProducesResponseType(typeof(ApiResponse<TermDTO>), StatusCodes.Status500InternalServerError)]

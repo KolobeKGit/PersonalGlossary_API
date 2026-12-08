@@ -23,13 +23,12 @@ namespace PersonalGlossaryWeb.Services
             });
         }
 
-        public Task<T?> GetAllAsync<T>(string token)
+        public Task<T?> GetAllAsync<T>()
         {
             return SendAsync<T>(new ApiRequest
             {
                 ApiType = SD.ApiType.GET,
                 Url = APIEndpoint,
-                Token = token
                 
             });
         }

@@ -1,0 +1,52 @@
+﻿@using PersonalGlossary_API.Models.DTO
+@model TermDTO
+
+<div class="container my-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+
+            <!--Form Card-->
+            <div class="card">
+                <div class="card-header bg-danger d-flex text-white justify-content-between align-items-center">
+                    <span class="fw-semibold h3 pt-1">Delete Term</span>
+                </div>
+                <div class="card-body">
+                    <form method="post">
+
+                        <!--Term Title-->
+                        <div class="mb-3">
+                            <lable asp-for="Title" class="form-label">
+                                Title <span class="text-danger">*</span>
+                            </lable>
+                            <input asp-for="Title" class="form-control" placeholder="Enter Title" />
+                            <span asp-validation-for="Title" class="text-danger small"></span>
+                        </div>
+                        <!--Term Definition-->
+                        <div class="mb-3">
+                            <lable asp-for="Title" class="form-label">
+                                Definition <span class="text-danger">*</span>
+                            </lable>
+                            <textarea asp-for="Definition" class="form-control" rows="4"
+                                      placeholder="Define the term">
+                            </textarea>
+                            <span asp-validation-for="Definition" class="text-danger small"></span>
+                        </div>
+
+                        <!--Action Buttons-->
+                        <div class="d-flex gap-2 justify-content-end">
+                            <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+                            <button type="submit" class="btn btn-danger">
+                                <i class="bi bi-check me-2"></i>Delete Term
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @* Bundles the javascript libraries needed for asp.net core client-side validation  *@
+    <partial name="_ValidationScriptsPartial" />
+}

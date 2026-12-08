@@ -10,7 +10,7 @@ builder.Services.AddControllersWithViews();
 builder.Services.AddAutoMapper(o =>
 {
     o.CreateMap<TermDTO, TermCreateDTO>();
-    o.CreateMap<TermUpdateDTO, TermDTO>();
+    o.CreateMap<TermDTO, TermUpdateDTO>();
     //o.CreateMap<Term, TermDTO>();
     //Auth
     //o.CreateMap<User, UserDTO>();
